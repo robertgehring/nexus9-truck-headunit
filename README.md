@@ -309,3 +309,4 @@ read the charger chip and the bench measurements.
 - Android Image Kitchen by osm0sis, from its [XDA thread](https://xdaforums.com/t/tool-android-image-kitchen-unpack-repack-kernel-ramdisk-win-android-linux-mac.2073775/).
 - Magisk by topjohnwu (GPL-3.0), source at <https://github.com/topjohnwu/Magisk>.
 - Open Headunit (formerly Headunit Revived), the Android Auto receiver app.
+- Developed with the help of Claude (Anthropic's AI assistant), which wrote much of the code and documentation. Every change was built and tested by me on a real Nexus 9.
