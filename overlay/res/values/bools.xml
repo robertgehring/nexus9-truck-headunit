@@ -1,0 +1,13 @@
+<resources>
+    <!--
+      Android 7 never remembers the "Allow <app> to access this USB device?"
+      permission: it is forgotten every time the device disconnects, so the
+      dialog reappears on every engine start and stalls Android Auto.
+      Setting this to true makes Android grant USB access without asking
+      (intended by Google for car / kiosk builds).
+
+      Side effect: ANY app can use ANY USB device without a prompt.
+      Fine for a single-purpose tablet; do not use on a personal device.
+    -->
+    <bool name="config_disableUsbPermissionDialogs">true</bool>
+</resources>

@@ -1,0 +1,9 @@
+<!--
+  Runtime resource overlay for the Android framework ("android" package).
+  It changes one framework setting; see res/values/bools.xml.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.rob.usbnoprompt.overlay">
+    <overlay android:targetPackage="android" android:priority="99"/>
+    <application android:hasCode="false"/>
+</manifest>

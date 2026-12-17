@@ -1,0 +1,7 @@
+# Build outputs and the throwaway signing key
+*.apk
+*.idsig
+key.jks
+# Boot images and framework pulled from the tablet
+*.img
+framework-res.apk
